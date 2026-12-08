@@ -28,6 +28,8 @@ Tether hooks the game's `GameTooltip_SetDefaultAnchor` and moves the tooltip to 
 
 Offline, from the repository root: `lua5.1 tools/test_place.lua` (where the tooltip goes for a pointer position) and `lua5.1 tools/test_load.lua` (every file of the TOC against a stub game: the hook, the following, combat, the saved settings, the Settings page and the compartment line). Lint: `luacheck .`.
 
-## Licence
+## License
 
-MIT, see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Christoffer Hallas.
+
+If you send a pull request or other contribution, you agree to the [CLA](CLA.md).
