@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: Tether
+## Notes: The tooltip hangs from the mouse pointer and follows it (its top-left corner at the pointer's bottom-right), and goes back to the game's own place in combat. Its switches and distances are in the game's Settings, under AddOns.
+## Version: 0.4.0
+## IconTexture: Interface\AddOns\Tether\Media\Tether
+## AddonCompartmentFunc: Tether_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: Tether_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: Tether_OnAddonCompartmentLeave
+## SavedVariables: TetherDB
+## X-License: MIT
+
+Tether.lua
+Place.lua
+Follow.lua
+Page.lua
